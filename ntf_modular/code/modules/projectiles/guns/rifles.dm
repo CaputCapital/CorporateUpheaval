@@ -986,7 +986,7 @@
 	gun_features_flags = GUN_WIELDED_FIRING_ONLY|GUN_AMMO_COUNTER|GUN_CAN_POINTBLANK|GUN_SMOKE_PARTICLES
 	gun_firemode_list = list(GUN_FIREMODE_AUTOMATIC)
 	starting_attachment_types = list(/obj/item/attachable/stock/mparmil)
-	attachable_offset = list("muzzle_x" = 41, "muzzle_y" = 17,"rail_x" = 10, "rail_y" = 21, "under_x" = 21, "under_y" = 13, "stock_x" = 5, "stock_y" = 11)
+	attachable_offset = list("muzzle_x" = 41, "muzzle_y" = 18,"rail_x" = 10, "rail_y" = 21, "under_x" = 21, "under_y" = 13, "stock_x" = 5, "stock_y" = 11)
 	actions_types = list(/datum/action/item_action/aim_mode)
 	aim_fire_delay = 0.3 SECONDS
 	aim_speed_modifier = 3
@@ -1063,7 +1063,7 @@
 	gun_features_flags = GUN_WIELDED_FIRING_ONLY|GUN_AMMO_COUNTER|GUN_CAN_POINTBLANK|GUN_SMOKE_PARTICLES
 	gun_firemode_list = list(GUN_FIREMODE_AUTOMATIC)
 	starting_attachment_types = list(/obj/item/attachable/scope/marine, /obj/item/attachable/stock/mparexport)
-	attachable_offset = list("muzzle_x" = 41, "muzzle_y" = 17,"rail_x" = 10, "rail_y" = 21, "under_x" = 21, "under_y" = 13, "stock_x" = 5, "stock_y" = 11)
+	attachable_offset = list("muzzle_x" = 41, "muzzle_y" = 18,"rail_x" = 10, "rail_y" = 21, "under_x" = 21, "under_y" = 13, "stock_x" = 5, "stock_y" = 11)
 	actions_types = list(/datum/action/item_action/aim_mode)
 	aim_fire_delay = 0.5 SECONDS
 	aim_speed_modifier = 4
@@ -1780,7 +1780,7 @@
 	gun_firemode_list = list(GUN_FIREMODE_AUTOMATIC)
 	starting_attachment_types = list(/obj/item/attachable/motiondetector/advanced/sg)
 	gun_skill_category = SKILL_SMARTGUN //Uses SG skill for the penalties.
-	attachable_offset = list("muzzle_x" = 42, "muzzle_y" = 17,"rail_x" = 15, "rail_y" = 21, "under_x" = 24, "under_y" = 14, "stock_x" = 12, "stock_y" = 13)
+	attachable_offset = list("muzzle_x" = 42, "muzzle_y" = 17,"rail_x" = 18, "rail_y" = 24, "under_x" = 31, "under_y" = 13, "stock_x" = 12, "stock_y" = 13)
 	fire_delay = 0.1 SECONDS
 	burst_amount = 0
 	accuracy_mult_unwielded = 0.75
